@@ -1,6 +1,6 @@
-# Simple Programming Language
+# Programming Language Interpreter
 
-A minimal programming language implementation with basic features like:
+A programming language implementation with features like:
 
 - Variables and assignment
 - Basic arithmetic operations
